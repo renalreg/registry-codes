@@ -225,12 +225,15 @@ def clean_data(
     if duplicate_count > 0:
         print(f"WARNING: Removed {duplicate_count} duplicate rows in {table_name}")
 
-    elif missing_count > 0:
+    else:
+        print(f"No duplicate rows in {table_name}")
+
+    if missing_count > 0:
         print(
             f"WARNING: Removed {missing_count} rows with missing key values in {table_name}"
         )
     else:
-        print(f"No data cleaning applied to data loaded into {table_name}")
+        print(f"No missing data in {table_name}")
 
     if fill_creation_date:
         if hasattr(TABLE_MODEL_MAP[table_name]["sqla_model"], "creation_date"):

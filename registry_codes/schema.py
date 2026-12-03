@@ -91,7 +91,7 @@ TABLE_MODEL_MAP: dict[str, TableInfo] = {
     "rr_data_definition": {
         "sqla_model": RRDataDefinition,
         "excluded_columns": [],
-        "unique_columns": ["upload_key"],
+        "unique_columns": ["table_name", "field_name"],
         "dependencies": [],
     },
     "ukrdc_ods_gp_codes": {
