@@ -1,6 +1,6 @@
-import pandas as pd
 from pathlib import Path
 
+import pandas as pd
 
 gp_codes_path = Path("tables") / "ukrdc_ods_gp_codes" / "egpcur.csv"
 practice_codes_path = Path("tables") / "ukrdc_ods_gp_codes" / "epraccur.csv"
@@ -25,12 +25,8 @@ gp_and_practice_codes_df = pd.concat(
 )
 
 # Truncate strings to 50 and 35 characters
-gp_and_practice_codes_df.iloc[:, 1] = gp_and_practice_codes_df.iloc[:, 2].apply(
-    lambda x: x[:50] if len(x) > 50 else x
-)
-gp_and_practice_codes_df.iloc[:, 2] = gp_and_practice_codes_df.iloc[:, 3].apply(
-    lambda x: x[:35] if len(x) > 35 else x
-)
+gp_and_practice_codes_df.iloc[:, 1] = gp_and_practice_codes_df.iloc[:, 2].str[:50]
+gp_and_practice_codes_df.iloc[:, 2] = gp_and_practice_codes_df.iloc[:, 3].str[:35]
 
 gp_and_practice_codes_df.columns = [
     "code",
