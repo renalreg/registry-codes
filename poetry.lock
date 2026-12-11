@@ -1653,14 +1653,14 @@ files = [
 
 [[package]]
 name = "ukrdc-sqla"
-version = "5.3.4"
+version = "5.3.6"
 description = "SQLAlchemy models for the UKRDC"
 optional = false
 python-versions = "<4.0,>=3.10.0"
 groups = ["main"]
 files = [
-    {file = "ukrdc_sqla-5.3.4-py3-none-any.whl", hash = "sha256:ad1fc28c8134243ee07c30feba774662f76dc8be513c9116124fe26487dd8d06"},
-    {file = "ukrdc_sqla-5.3.4.tar.gz", hash = "sha256:544258c20a50b67ad7287d50a0c43560d2bb31973612c9d3e180a57c4f563850"},
+    {file = "ukrdc_sqla-5.3.6-py3-none-any.whl", hash = "sha256:d45ca3969e7ce5c09d13cc11067ee940541d8cce39d7acf43ec80f4f5fa46ef5"},
+    {file = "ukrdc_sqla-5.3.6.tar.gz", hash = "sha256:5a644b2307e290acf817f630c9ef901010bc62c6c764260e65bf6786c23b6852"},
 ]
 
 [package.dependencies]
