@@ -41,6 +41,7 @@ services:
       sh -c  "
          python scripts/process_ods.py &&
          python scripts/build_postgres.py &&
+         python scripts/build_mssql.py output/registry_codes_mssql.sqlite &&
          if [ \"$$INCLUDE_ODS\" = \"true\" ]; then
            python scripts/build_sqlite.py output/registry_codes.sqlite --large-tables;
          else
