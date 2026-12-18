@@ -105,6 +105,7 @@ jobs:
           files: |
             output/registry_codes.sqlite
             output/registry_codes.dump
+            output/registry_codes_mssql.sqlite
           fail_on_unmatched_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
